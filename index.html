@@ -1,25 +1,358 @@
-
 <!DOCTYPE html>
 <html lang="ko">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Daniel Lee Portfolio</title>
+    <meta name="description"
+          content="ingu의 개인 포트폴리오. 실무 경험, 기술 역량 및 개발 프로젝트를 소개합니다.">
+
+    <title>ingu | Personal Portfolio</title>
 
     <link rel="stylesheet" href="css/style.css">
-    <script src="js/main.js" defer></script>
+
+    <script type="module" src="js/main.js" defer></script>
 </head>
+
 <body>
-    <main>
-        <h1>Daniel Lee Portfolio</h1>
 
-        <p>경험에 기술을 더하고, 아이디어를 현실로 만듭니다.</p>
+    <!-- Header -->
+    <header id="header" class="site-header">
+        <div class="container header-container">
 
-        <button id="test-button">JavaScript 테스트</button>
+            <a href="#hero" class="brand-logo">ingu</a>
 
-        <p id="test-result">JavaScript 연결 확인 전</p>
-        <p id="json-result">JSON 연결 확인 전</p>
+            <nav id="navigation" class="navigation" aria-label="주 메뉴">
+                <ul class="nav-list">
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+
+                <button id="theme-toggle"
+                        class="theme-toggle"
+                        type="button"
+                        aria-label="다크 모드 전환"
+                        aria-pressed="false">
+                    Dark Mode
+                </button>
+
+                <button id="menu-toggle"
+                        class="menu-toggle"
+                        type="button"
+                        aria-label="메뉴 열기"
+                        aria-controls="navigation"
+                        aria-expanded="false">
+                    Menu
+                </button>
+
+            </div>
+        </div>
+    </header>
+
+
+    <!-- Main -->
+    <main id="main-content">
+
+        <!-- Hero -->
+        <section id="hero" class="hero-section">
+            <div class="container hero-container">
+
+                <p id="hero-greeting" class="hero-greeting"></p>
+
+                <h1 id="hero-headline">ingu Portfolio</h1>
+
+                <p id="hero-description" class="hero-description"></p>
+
+                <p class="typing-wrapper">
+                    <span id="typing-text"></span>
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#projects" class="button button-primary">
+                        View Projects
+                    </a>
+
+                    <a href="#contact" class="button button-secondary">
+                        Contact Me
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- About -->
+        <section id="about" class="section about-section">
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="section-label">01 / ABOUT</p>
+                    <h2>About Me</h2>
+                </div>
+
+                <!-- Profile -->
+                <div class="profile-layout">
+
+                    <div class="profile-image">
+                        <img src="images/profile.png"
+                             alt="ingu 개인 브랜드 로고"
+                             width="600"
+                             height="600">
+                    </div>
+
+                    <div class="profile-content">
+                        <h3 id="profile-name"></h3>
+                        <div id="profile-description"></div>
+                    </div>
+
+                </div>
+
+                <!-- Key Highlights -->
+                <section class="about-subsection">
+                    <h3>Key Highlights</h3>
+                    <div id="highlights-list" class="highlights-grid"></div>
+                </section>
+
+                <!-- Career -->
+                <section class="about-subsection">
+                    <h3>Career</h3>
+                    <div id="career-list" class="career-timeline"></div>
+                </section>
+
+                <!-- Certifications -->
+                <section class="about-subsection">
+                    <h3>Certifications</h3>
+                    <div id="certifications-list" class="certifications-grid"></div>
+                </section>
+
+                <!-- Awards -->
+                <section class="about-subsection">
+                    <h3>Awards &amp; Honors</h3>
+                    <div id="awards-list" class="awards-list"></div>
+                </section>
+
+                <!-- External Evaluation Activities -->
+                <section class="about-subsection">
+                    <h3>External Evaluation Activities</h3>
+
+                    <p id="evaluation-summary"></p>
+
+                    <div id="evaluation-list" class="evaluation-list"></div>
+
+                    <button id="evaluation-toggle"
+                            class="button button-secondary"
+                            type="button"
+                            aria-controls="evaluation-list"
+                            aria-expanded="false"
+                            hidden>
+                        View All Activities
+                    </button>
+                </section>
+
+                <!-- Professional Training -->
+                <section class="about-subsection">
+                    <h3>Professional Training</h3>
+                    <div id="training-list" class="training-list"></div>
+                </section>
+
+            </div>
+        </section>
+
+
+        <!-- Skills -->
+        <section id="skills" class="section skills-section">
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="section-label">02 / SKILLS</p>
+                    <h2>Skills &amp; Tools</h2>
+
+                    <p>
+                        아이디어를 현실로 구현하기 위해 활용하는 기술과 도구입니다.
+                    </p>
+                </div>
+
+                <div id="skills-list" class="skills-grid"></div>
+
+            </div>
+        </section>
+
+
+        <!-- Projects -->
+        <section id="projects" class="section projects-section">
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="section-label">03 / PROJECTS</p>
+                    <h2>Projects</h2>
+
+                    <p>
+                        실무 경험과 기술을 연결하여 구현한 프로젝트입니다.
+                    </p>
+                </div>
+
+                <!-- Featured Projects -->
+                <section class="projects-subsection">
+                    <h3>Featured Projects</h3>
+
+                    <div id="featured-projects"
+                         class="featured-projects-list">
+                    </div>
+                </section>
+
+                <!-- GitHub Repositories -->
+                <section class="projects-subsection">
+                    <h3>GitHub Repositories</h3>
+
+                    <div id="github-filters"
+                         class="filter-list"
+                         role="group"
+                         aria-label="프로젝트 언어별 필터">
+                    </div>
+
+                    <div id="github-status"
+                         class="github-status"
+                         role="status"
+                         aria-live="polite">
+                        프로젝트 연동 준비 중...
+                    </div>
+
+                    <div id="github-projects"
+                         class="projects-grid">
+                    </div>
+                </section>
+
+            </div>
+        </section>
+
+
+        <!-- Contact -->
+        <section id="contact" class="section contact-section">
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="section-label">04 / CONTACT</p>
+                    <h2>Let's Work Together.</h2>
+
+                    <p id="contact-description">
+                        새로운 아이디어, 기술적인 도전, 협업에 관한 이야기를 환영합니다.
+                    </p>
+                </div>
+
+                <form id="contact-form" class="contact-form" method="post" novalidate>
+
+                    <fieldset id="contact-fields" disabled>
+
+                        <legend>문의하기</legend>
+
+                        <!-- Name -->
+                        <div class="form-group">
+                            <label for="contact-name">이름 · Name *</label>
+
+                            <input type="text"
+                                   id="contact-name"
+                                   name="name"
+                                   autocomplete="name"
+                                   required
+                                   aria-describedby="name-error">
+
+                            <p id="name-error" class="form-error"></p>
+                        </div>
+
+                        <!-- Email -->
+                        <div class="form-group">
+                            <label for="contact-email">이메일 · Email *</label>
+
+                            <input type="email"
+                                   id="contact-email"
+                                   name="email"
+                                   autocomplete="email"
+                                   required
+                                   aria-describedby="email-error">
+
+                            <p id="email-error" class="form-error"></p>
+                        </div>
+
+                        <!-- Subject -->
+                        <div class="form-group">
+                            <label for="contact-subject">문의 유형 · Subject</label>
+
+                            <select id="contact-subject" name="subject">
+                                <option value="">문의 유형을 선택해 주세요.</option>
+                                <option value="project">프로젝트 개발</option>
+                                <option value="technical">기술 문의</option>
+                                <option value="collaboration">협업 제안</option>
+                                <option value="other">기타 문의</option>
+                            </select>
+                        </div>
+
+                        <!-- Message -->
+                        <div class="form-group">
+                            <label for="contact-message">메시지 · Message *</label>
+
+                            <textarea id="contact-message"
+                                      name="message"
+                                      rows="6"
+                                      required
+                                      aria-describedby="message-error"></textarea>
+
+                            <p id="message-error" class="form-error"></p>
+                        </div>
+
+                        <p id="privacy-notice" class="privacy-notice"></p>
+
+                        <button id="contact-submit"
+                                class="button button-primary"
+                                type="submit">
+                            Send Message
+                        </button>
+
+                    </fieldset>
+
+                    <div id="form-status"
+                         class="form-status"
+                         role="status"
+                         aria-live="polite">
+                    </div>
+
+                </form>
+
+            </div>
+        </section>
+
     </main>
+
+
+    <!-- Footer -->
+    <footer id="footer" class="site-footer">
+        <div class="container footer-container">
+
+            <a href="#hero" class="brand-logo">ingu</a>
+
+            <p id="copyright"></p>
+
+            <div id="social-links" class="social-links"></div>
+
+            <p id="footer-disclaimer" class="footer-disclaimer"></p>
+
+        </div>
+    </footer>
+
+
+    <!-- Scroll To Top -->
+    <button id="scroll-top"
+            class="scroll-top"
+            type="button"
+            aria-label="페이지 맨 위로 이동"
+            hidden>
+        ↑
+    </button>
+
 </body>
 </html>

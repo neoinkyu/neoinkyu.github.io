@@ -1,6 +1,422 @@
-
 {
-    "name": "이인규",
-    "englishName": "Daniel Lee",
-    "headline": "경험에 기술을 더하고, 아이디어를 현실로 만듭니다."
+    "site": {
+        "title": "ingu | Personal Portfolio",
+        "description": "ingu의 개인 포트폴리오. 실무 경험, 기술 역량 및 개발 프로젝트를 소개합니다.",
+        "language": "ko"
+    },
+    "personal": {
+        "name": "이인규",
+        "brandName": "ingu",
+        "profileImage": "images/profile.png",
+        "profileImageAlt": "ingu 개인 브랜드 로고"
+    },
+    "hero": {
+        "greeting": "HELLO, I'M ingu",
+        "headline": "경험에 기술을 더하고, 아이디어를 현실로 만듭니다.",
+        "description": "실무 경험을 바탕으로 AI와 소프트웨어 기술을 활용해 새로운 가능성을 만들어갑니다.",
+        "typingTexts": [
+            "Problem Solver",
+            "AI Enthusiast",
+            "Service Builder",
+            "Lifelong Learner"
+        ]
+    },
+    "about": {
+        "paragraphs": [
+            "안녕하세요. 이인규(ingu)입니다.",
+            "한국전자통신연구원과 연구개발특구진흥재단에서 근무하며 기술평가, 기술이전, 기술사업화, 실증특례, 경영지원 등 다양한 실무 경험을 쌓아왔습니다.",
+            "실무에서 마주하는 문제를 새로운 기술로 해결하는 데 관심이 있으며, AI, 데이터 분석, 업무 자동화, 웹서비스 개발 등을 학습하고 실제 업무에 적용하고 있습니다.",
+            "오랜 실무 경험에 기술적 역량을 더해 아이디어를 구체화하고, 실질적인 가치를 창출하는 서비스를 만들어가고자 합니다."
+        ]
+    },
+    "career": [
+        {
+            "id": "career-001",
+            "organization": "연구개발특구진흥재단",
+            "startDate": "2013.09",
+            "endDate": null,
+            "responsibilities": [
+                "기술평가",
+                "실증특례",
+                "안전·보안 등"
+            ]
+        },
+        {
+            "id": "career-002",
+            "organization": "한국전자통신연구원(ETRI)",
+            "startDate": "2009.03",
+            "endDate": "2013.08",
+            "responsibilities": [
+                "기술평가",
+                "기술이전",
+                "기술지주회사 등"
+            ]
+        }
+    ],
+    "certifications": [
+        {
+            "id": "cert-001",
+            "name": "공공기관 소방안전관리자",
+            "date": "2024.04",
+            "issuer": "한국소방안전원"
+        },
+        {
+            "id": "cert-002",
+            "name": "국제가치평가사(ICVS)",
+            "date": "2018.03",
+            "issuer": "IACVS"
+        },
+        {
+            "id": "cert-003",
+            "name": "기술거래사",
+            "date": "2013.05",
+            "issuer": "산업통상자원부"
+        },
+        {
+            "id": "cert-004",
+            "name": "기업·기술가치평가사",
+            "date": "2010.10",
+            "issuer": "한국기업·기술가치평가협회"
+        }
+    ],
+    "awards": [
+        {
+            "id": "award-001",
+            "title": "코디세이 AI 네이티브 우수 프로젝트 장려상",
+            "date": "2026.11",
+            "issuer": "대전정보문화산업진흥원"
+        },
+        {
+            "id": "award-002",
+            "title": "안전정책 및 생활안전 유공 장관표창",
+            "date": "2025.12",
+            "issuer": "행정안전부"
+        },
+        {
+            "id": "award-003",
+            "title": "노사협력 문화 유공자 포상",
+            "date": "2020.04",
+            "issuer": "연구개발특구진흥재단"
+        },
+        {
+            "id": "award-004",
+            "title": "연구개발특구 기술사업화 대상 장관표창",
+            "date": "2018.02",
+            "issuer": "과학기술정보통신부"
+        }
+    ],
+    "evaluationActivities": [
+        {
+            "id": "evaluation-001",
+            "date": "2026.12",
+            "title": "한OOOOOOOOO 2026년도 제10차 계약심의위원회",
+            "organization": "한OOOOOOOOO"
+        },
+        {
+            "id": "evaluation-002",
+            "date": "2026.11",
+            "title": "2026학년도 고교학점제 학교 밖 교육 ‘섬너머학교’ 대면 수업 운영 지원 용역 선정평가",
+            "organization": "한OOOOOOO"
+        },
+        {
+            "id": "evaluation-003",
+            "date": "2026.11",
+            "title": "한OOOOOOOOO 2026년도 제9차 계약심의위원회",
+            "organization": "한OOOOOOOOO"
+        },
+        {
+            "id": "evaluation-004",
+            "date": "2026.10",
+            "title": "지식재산 보호·혁신·상용화 분야 R&D 신규 사업 기획 용역 선정평가위원회",
+            "organization": "한OOOOOOOO"
+        },
+        {
+            "id": "evaluation-005",
+            "date": "2026.10",
+            "title": "한OOOOOOOOO 2026년도 제7차 계약심의위원회",
+            "organization": "한OOOOOOOOO"
+        },
+        {
+            "id": "evaluation-006",
+            "date": "2026.08",
+            "title": "2026년도 제3차 정규직(행정일반) 채용 1차 면접심사위원회",
+            "organization": "국OOOOOOOO"
+        },
+        {
+            "id": "evaluation-007",
+            "date": "2026.07",
+            "title": "한OOOOOOOOO 2026년도 제5차 계약심의위원회",
+            "organization": "한OOOOOOOOO"
+        },
+        {
+            "id": "evaluation-008",
+            "date": "2026.07",
+            "title": "특허 빅데이터 기반 특허 조사 및 분석 용역(2차) 선정평가",
+            "organization": "한OOOOOOOO"
+        },
+        {
+            "id": "evaluation-009",
+            "date": "2025.11",
+            "title": "2026년도 CUop 프로그램 사업화 지원 및 컨설팅 용역 선정평가",
+            "organization": "한OOOOOO"
+        },
+        {
+            "id": "evaluation-010",
+            "date": "2025.03",
+            "title": "국OOOOOO 기간제 계약직 채용 면접심사",
+            "organization": "국OOOOOO"
+        },
+        {
+            "id": "evaluation-011",
+            "date": "2024.12",
+            "title": "기OOOOOO 구내식당 및 카페 위탁용역 선정평가",
+            "organization": "기OOOOOO"
+        },
+        {
+            "id": "evaluation-012",
+            "date": "2024.11",
+            "title": "한OOOOOOOOO 2024년도 제2차 계약심의위원회",
+            "organization": "한OOOOOOOOO"
+        }
+    ],
+    "training": [
+        {
+            "id": "training-001",
+            "name": "코디세이 AI네이티브",
+            "organization": "대전정보문화산업진흥원",
+            "startDate": "2026.07",
+            "endDate": "2026.11",
+            "description": "AI·SW 개발 및 실전 프로젝트 수행",
+            "achievements": [
+                "우수 프로젝트 장려상"
+            ]
+        }
+    ],
+    "skills": [
+        {
+            "id": "programming",
+            "category": "Programming",
+            "items": [
+                "Python",
+                "JavaScript"
+            ]
+        },
+        {
+            "id": "frontend",
+            "category": "Frontend",
+            "items": [
+                "HTML5",
+                "CSS3"
+            ]
+        },
+        {
+            "id": "backend",
+            "category": "Backend",
+            "items": [
+                "FastAPI",
+                "Uvicorn"
+            ]
+        },
+        {
+            "id": "database",
+            "category": "Database",
+            "items": [
+                "PostgreSQL",
+                "Supabase"
+            ]
+        },
+        {
+            "id": "cloud",
+            "category": "Cloud & Infrastructure",
+            "items": [
+                "Oracle Cloud Infrastructure",
+                "Ubuntu",
+                "Caddy",
+                "systemd"
+            ]
+        },
+        {
+            "id": "ai",
+            "category": "AI & Automation",
+            "items": [
+                "OpenAI Codex",
+                "Claude Code",
+                "LLM",
+                "OCR"
+            ]
+        },
+        {
+            "id": "development-tools",
+            "category": "Development Tools",
+            "items": [
+                "VS Code",
+                "Git",
+                "GitHub",
+                "Google Colab"
+            ]
+        },
+        {
+            "id": "deployment",
+            "category": "Deployment & Operations",
+            "items": [
+                "GitHub Pages",
+                "Render",
+                "Vercel"
+            ]
+        },
+        {
+            "id": "api",
+            "category": "API & Integration",
+            "items": [
+                "REST API",
+                "K-EXAONE 2.5 API",
+                "VWorld API",
+                "Dashboard API"
+            ]
+        },
+        {
+            "id": "gis",
+            "category": "GIS & Spatial Data",
+            "items": [
+                "GIS",
+                "PNU",
+                "법정동코드",
+                "행정구역 경계 데이터"
+            ]
+        }
+    ],
+    "featuredProjects": [
+        {
+            "id": "safety-dashboard",
+            "order": 1,
+            "visible": true,
+            "title": "안전신문고 데이터 분석 대시보드",
+            "englishTitle": "Safety Report Analytics Dashboard",
+            "description": "안전신문고 신고 데이터를 체계적으로 관리하고 분석하기 위해 개발한 웹서비스입니다. 엑셀 데이터의 자동 정제부터 공간정보 분석, 통계 시각화, AI 기반 자연어 질의까지 데이터 처리 전반을 연결하였습니다.",
+            "features": [
+                {
+                    "title": "데이터 자동 전처리",
+                    "description": "엑셀 파일 구조 인식, 열 이름 매핑 및 신고 유형 표준화"
+                },
+                {
+                    "title": "주소 데이터 표준화",
+                    "description": "법정동코드 및 PNU를 활용한 주소 데이터 처리"
+                },
+                {
+                    "title": "공간정보 분석",
+                    "description": "VWorld API 기반 연구개발특구 해당 여부 판정"
+                },
+                {
+                    "title": "데이터 품질관리",
+                    "description": "중복 저장 방지, 관리자 검토 및 승인, 월별 자료 교체"
+                },
+                {
+                    "title": "통계 대시보드",
+                    "description": "기간별·유형별·지역별 신고 현황 시각화"
+                },
+                {
+                    "title": "GIS 시각화",
+                    "description": "행정구역 단위의 신고 현황 지도 분석"
+                },
+                {
+                    "title": "경제적 편익 분석",
+                    "description": "신고 유형별 경제적 편익 추정"
+                },
+                {
+                    "title": "AI 챗봇",
+                    "description": "K-EXAONE 2.5 API 기반 자연어 통계 질의"
+                },
+                {
+                    "title": "클라우드 운영",
+                    "description": "OCI 기반 서버 구축 및 HTTPS 웹서비스 운영"
+                },
+                {
+                    "title": "개인정보 보호",
+                    "description": "개인 식별정보를 저장하지 않는 데이터 관리 구조"
+                }
+            ],
+            "technologies": [
+                "Python",
+                "HTML",
+                "CSS",
+                "JavaScript",
+                "FastAPI",
+                "Uvicorn",
+                "Supabase",
+                "PostgreSQL",
+                "Oracle Cloud Infrastructure",
+                "Ubuntu",
+                "Caddy",
+                "systemd",
+                "K-EXAONE 2.5 API",
+                "VWorld API",
+                "GIS"
+            ],
+            "architecture": [
+                "안전신문고 신고 데이터(Excel)",
+                "데이터 추출 및 표준화",
+                "법정동코드 및 PNU 변환",
+                "VWorld API 기반 특구 판정",
+                "관리자 검토 및 승인",
+                "Supabase PostgreSQL",
+                "FastAPI",
+                "통계 분석 · GIS 지도 · AI 챗봇"
+            ],
+            "websiteUrl": "https://inno-safety.duckdns.org/",
+            "githubUrl": null,
+            "media": {
+                "type": "video",
+                "src": "videos/safety-dashboard.mp4",
+                "poster": "images/projects/safety-dashboard-poster.jpg",
+                "autoplay": true,
+                "muted": true,
+                "loop": true
+            }
+        }
+    ],
+    "github": {
+        "username": "neoinkyu",
+        "apiBaseUrl": "https://api.github.com",
+        "profileUrl": "https://github.com/neoinkyu",
+        "excludedRepositories": []
+    },
+    "contact": {
+        "title": "Let's Work Together.",
+        "description": "새로운 아이디어, 기술적인 도전, 협업에 관한 이야기를 환영합니다.",
+        "provider": "formspree",
+        "endpoint": "",
+        "privacyNotice": "문의 시 입력한 이름, 이메일 및 메시지는 문의 확인과 답변을 위해 이용되며, Formspree를 통해 전송됩니다.",
+        "subjects": [
+            {
+                "value": "project",
+                "label": "프로젝트 개발"
+            },
+            {
+                "value": "technical",
+                "label": "기술 문의"
+            },
+            {
+                "value": "collaboration",
+                "label": "협업 제안"
+            },
+            {
+                "value": "other",
+                "label": "기타 문의"
+            }
+        ]
+    },
+    "socialLinks": [
+        {
+            "id": "github",
+            "name": "GitHub",
+            "url": "https://github.com/neoinkyu"
+        }
+    ],
+    "footer": {
+        "copyrightName": "ingu",
+        "disclaimer": "본 웹사이트는 개인 포트폴리오이며, 소속기관의 공식 입장을 대변하지 않습니다."
+    },
+    "settings": {
+        "evaluationPreviewCount": 5
+    }
 }

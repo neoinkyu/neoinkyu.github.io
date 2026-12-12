@@ -1,30 +1,67 @@
+/* ========================================
+   ingu Personal Portfolio
+   Main JavaScript
+   ======================================== */
 
-const testButton = document.querySelector("#test-button");
-const testResult = document.querySelector("#test-result");
-const jsonResult = document.querySelector("#json-result");
+import {
+    loadProfile,
+    renderProfile
+} from "./profile.js";
 
-// JavaScript 연결 테스트
-testButton.addEventListener("click", () => {
-    testResult.textContent = "JavaScript 연결 성공!";
-});
 
-// JSON 데이터 불러오기 테스트
-const loadProfile = async () => {
+// 웹사이트 초기화
+const initializeApp = async () => {
+
     try {
-        const response = await fetch("data/profile.json");
 
-        if (!response.ok) {
-            throw new Error("JSON 데이터를 불러올 수 없습니다.");
-        }
+        // 1. JSON 데이터 불러오기
+        const profile = await loadProfile();
 
-        const profile = await response.json();
+        // 2. 전체 콘텐츠 화면 표시
+        renderProfile(profile);
 
-        jsonResult.textContent = `JSON 연결 성공: ${profile.englishName}`;
+        // 3. 실행 결과 확인
+        console.log("ingu Portfolio initialized.");
+        console.log("Profile data loaded successfully.");
+        console.log("Profile rendered successfully.");
+
+        console.log("Career:", profile.career.length);
+        console.log(
+            "Certifications:",
+            profile.certifications.length
+        );
+        console.log("Awards:", profile.awards.length);
+        console.log(
+            "Evaluation Activities:",
+            profile.evaluationActivities.length
+        );
+        console.log(
+            "Skill Categories:",
+            profile.skills.length
+        );
+        console.log(
+            "Featured Projects:",
+            profile.featuredProjects.length
+        );
 
     } catch (error) {
-        jsonResult.textContent = "JSON 연결 실패";
-        console.error(error);
+
+        console.error(
+            "Portfolio initialization failed:",
+            error
+        );
+
+        const description = document.querySelector(
+            "#hero-description"
+        );
+
+        if (description) {
+            description.textContent =
+                "프로필 정보를 불러올 수 없습니다.";
+        }
     }
 };
 
-loadProfile();
+
+// 웹사이트 초기화 실행
+initializeApp();
