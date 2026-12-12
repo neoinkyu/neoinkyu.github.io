@@ -12,11 +12,17 @@ import {
     initializeNavigation
 } from "./navigation.js";
 
+import {
+    initializeTheme
+} from "./theme.js";
 
 // 웹사이트 초기화
 const initializeApp = async () => {
 
     try {
+
+        // 테마 설정 초기화
+        initializeTheme();
 
         // 1. JSON 데이터 불러오기
         const profile = await loadProfile();

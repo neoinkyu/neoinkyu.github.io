@@ -111,6 +111,53 @@
 
 
 /* ========================================
+   Dark Theme Tokens
+   ======================================== */
+
+:root {
+    color-scheme: light;
+}
+
+[data-theme="dark"] {
+
+    color-scheme: dark;
+
+    /* Background Colors */
+    --color-background: #020617;
+    --color-background-alt: #0F172A;
+    --color-surface: #1E293B;
+
+    /* Text Colors */
+    --color-text: #F8FAFC;
+    --color-text-muted: #94A3B8;
+
+    /* Brand Colors */
+    --color-primary: #60A5FA;
+    --color-primary-hover: #93C5FD;
+    --color-accent: #38BDF8;
+    --color-on-primary: #020617;
+
+    /* Border & Tags */
+    --color-border: #334155;
+    --color-tag-background: #172554;
+
+    /* Status Colors */
+    --color-success: #4ADE80;
+    --color-error: #F87171;
+
+    /* Shadows */
+    --shadow-sm:
+        0 2px 8px rgba(0, 0, 0, 0.15);
+
+    --shadow-md:
+        0 8px 24px rgba(0, 0, 0, 0.25);
+
+    --shadow-lg:
+        0 16px 40px rgba(0, 0, 0, 0.35);
+}
+
+
+/* ========================================
    2. CSS Reset
    ======================================== */
 
@@ -2485,6 +2532,51 @@ main {
         background-color: var(--color-tag-background);
 
         border-radius: var(--radius-md);
+    }
+
+}
+
+
+/* ========================================
+   31. Theme Interactions
+   ======================================== */
+
+.theme-toggle {
+    gap: var(--space-2);
+}
+
+.theme-icon {
+    font-size: 22px;
+    line-height: 1;
+}
+
+.theme-label {
+    white-space: nowrap;
+}
+
+
+/* Dark Mode Active State */
+
+.theme-toggle[aria-pressed="true"] {
+    background-color: var(--color-tag-background);
+
+    color: var(--color-primary);
+
+    border-color: var(--color-primary);
+}
+
+
+/* Compact Mobile Header */
+
+@media (max-width: 480px) {
+
+    .theme-toggle {
+        width: 40px;
+        padding: 0;
+    }
+
+    .theme-label {
+        display: none;
     }
 
 }
