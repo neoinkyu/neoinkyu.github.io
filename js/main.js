@@ -8,6 +8,10 @@ import {
     renderProfile
 } from "./profile.js";
 
+import {
+    initializeNavigation
+} from "./navigation.js";
+
 
 // 웹사이트 초기화
 const initializeApp = async () => {
@@ -19,6 +23,9 @@ const initializeApp = async () => {
 
         // 2. 전체 콘텐츠 화면 표시
         renderProfile(profile);
+
+        // 네비게이션 및 스크롤 기능 초기화
+        initializeNavigation();
 
         // 3. 실행 결과 확인
         console.log("ingu Portfolio initialized.");
