@@ -171,11 +171,21 @@ const renderAbout = (personal, about) => {
         image.alt = profileImageAlt;
     }
 
-    // Header와 Footer 브랜드명 변경
+    // Header와 Footer 브랜드 로고 설정
     document.querySelectorAll(".brand-logo")
         .forEach((element) => {
-            element.textContent = brandName;
+
+            const logo = element.querySelector("img");
+
+            if (logo) {
+                logo.src = personal.brandLogo;
+                logo.alt = `${brandName} 홈`;
+            } else {
+                element.textContent = brandName;
+            }
+
         });
+
 };
 
 
