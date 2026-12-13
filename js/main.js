@@ -16,6 +16,10 @@ import {
     initializeTheme
 } from "./theme.js";
 
+import {
+    initializeGitHub
+} from "./github.js";
+
 // 웹사이트 초기화
 const initializeApp = async () => {
 
@@ -32,6 +36,9 @@ const initializeApp = async () => {
 
         // 네비게이션 및 스크롤 기능 초기화
         initializeNavigation();
+
+        // GitHub API 연동 초기화
+        initializeGitHub(profile.github);
 
         // 3. 실행 결과 확인
         console.log("ingu Portfolio initialized.");
