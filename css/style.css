@@ -802,7 +802,8 @@ main {
 
     align-items: center;
 
-    min-height: 36px;
+    min-height: 1.7em;
+    line-height: 1.7;
 
     color: var(--color-primary);
 
@@ -1339,20 +1340,19 @@ main {
     gap: var(--space-4);
 }
 
+
 .skill-card {
     display: flex;
 
     flex-direction: column;
 
-    gap: var(--space-5);
+    gap: var(--space-4);
 }
 
 .skill-card h3 {
-    padding-bottom: var(--space-3);
-
-    border-bottom: 1px solid var(--color-border);
-
     font-size: var(--font-size-lg);
+
+    line-height: 1.4;
 }
 
 .skill-items {
@@ -2730,4 +2730,195 @@ main {
         animation: none;
     }
 
+}
+
+/* ========================================
+   34. Hero Typing Animation
+   ======================================== */
+
+
+/* Screen Reader Only */
+
+.sr-only {
+    position: absolute;
+
+    width: 1px;
+    height: 1px;
+
+    padding: 0;
+
+    overflow: hidden;
+
+    clip-path: inset(50%);
+
+    white-space: nowrap;
+
+    border: 0;
+}
+
+
+/* Typing Cursor */
+
+.typing-wrapper::after {
+    display: none;
+}
+
+.typing-wrapper.typing-active::after {
+    display: inline-block;
+
+    animation: typing-blink 1s step-end infinite;
+}
+
+
+@keyframes typing-blink {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0;
+    }
+
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+
+    .typing-wrapper.typing-active::after {
+        display: none;
+    }
+
+}
+
+/* ========================================
+   35. Scroll Reveal Animation
+   ======================================== */
+
+.reveal-pending {
+    opacity: 0;
+
+    translate: 0 16px;
+}
+
+.reveal-visible {
+    animation: reveal-in 550ms ease backwards;
+}
+
+
+@keyframes reveal-in {
+
+    from {
+        opacity: 0;
+
+        translate: 0 16px;
+    }
+
+    to {
+        opacity: 1;
+
+        translate: 0 0;
+    }
+
+}
+
+
+/* Keyboard Accessibility */
+
+.reveal-pending:focus-within {
+    opacity: 1;
+
+    translate: none;
+}
+
+
+/* Reduced Motion */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .reveal-pending,
+    .reveal-visible {
+        opacity: 1;
+
+        translate: none;
+
+        animation: none;
+    }
+
+}
+
+/* ========================================
+   36. Skills Design Refinements
+   ======================================== */
+
+
+/* Skill Card Heading */
+
+.skill-card-heading {
+    display: flex;
+
+    align-items: center;
+
+    gap: var(--space-3);
+
+    padding-bottom: var(--space-4);
+
+    border-bottom: 1px solid var(--color-border);
+}
+
+
+/* Category Icon */
+
+.skill-category-icon {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 44px;
+    height: 44px;
+
+    flex-shrink: 0;
+
+    background-color: var(--color-tag-background);
+
+    color: var(--color-primary);
+
+    border-radius: var(--radius-md);
+
+    font-size: 20px;
+
+    transition:
+        background-color var(--transition-base),
+        color var(--transition-base);
+}
+
+
+/* Icon Hover Effect */
+
+.skill-card:hover .skill-category-icon {
+    background-color: var(--color-primary);
+
+    color: var(--color-on-primary);
+}
+
+
+/* Skill Description */
+
+.skill-description {
+    color: var(--color-text-muted);
+
+    font-size: var(--font-size-sm);
+
+    line-height: 1.7;
+
+    word-break: keep-all;
+}
+
+
+/* Technology Tags */
+
+.skill-card .skill-items {
+    margin-top: auto;
 }

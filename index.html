@@ -20,8 +20,11 @@
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap"
         rel="stylesheet">
 
-    
 
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    
     <link rel="stylesheet" href="css/style.css">
 
     <script type="module" src="js/main.js" defer></script>
@@ -99,7 +102,8 @@
                 <p id="hero-description" class="hero-description"></p>
 
                 <p class="typing-wrapper">
-                    <span id="typing-text"></span>
+                    <span id="typing-text" aria-hidden="true"></span>
+                    <span id="typing-accessible" class="sr-only"></span>
                 </p>
 
                 <div class="hero-actions">

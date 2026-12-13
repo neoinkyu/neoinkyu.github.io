@@ -193,10 +193,14 @@
             ]
         }
     ],
+
+
     "skills": [
         {
             "id": "programming",
             "category": "Programming",
+            "icon": "fa-code",
+            "description": "데이터 처리 및 애플리케이션 개발",
             "items": [
                 "Python",
                 "JavaScript"
@@ -205,6 +209,8 @@
         {
             "id": "frontend",
             "category": "Frontend",
+            "icon": "fa-window-maximize",
+            "description": "웹 인터페이스 및 사용자 경험 구현",
             "items": [
                 "HTML5",
                 "CSS3"
@@ -213,6 +219,8 @@
         {
             "id": "backend",
             "category": "Backend",
+            "icon": "fa-server",
+            "description": "서버 애플리케이션 및 API 개발",
             "items": [
                 "FastAPI",
                 "Uvicorn"
@@ -221,6 +229,8 @@
         {
             "id": "database",
             "category": "Database",
+            "icon": "fa-database",
+            "description": "데이터베이스 구축 및 데이터 관리",
             "items": [
                 "PostgreSQL",
                 "Supabase"
@@ -229,6 +239,8 @@
         {
             "id": "cloud",
             "category": "Cloud & Infrastructure",
+            "icon": "fa-cloud",
+            "description": "클라우드 서버 구축 및 운영",
             "items": [
                 "Oracle Cloud Infrastructure",
                 "Ubuntu",
@@ -239,6 +251,8 @@
         {
             "id": "ai",
             "category": "AI & Automation",
+            "icon": "fa-robot",
+            "description": "인공지능 활용 및 업무 자동화",
             "items": [
                 "OpenAI Codex",
                 "Claude Code",
@@ -249,6 +263,8 @@
         {
             "id": "development-tools",
             "category": "Development Tools",
+            "icon": "fa-screwdriver-wrench",
+            "description": "개발환경 구축 및 소스코드 관리",
             "items": [
                 "VS Code",
                 "Git",
@@ -259,6 +275,8 @@
         {
             "id": "deployment",
             "category": "Deployment & Operations",
+            "icon": "fa-rocket",
+            "description": "웹서비스 배포 및 운영",
             "items": [
                 "GitHub Pages",
                 "Render",
@@ -268,16 +286,22 @@
         {
             "id": "api",
             "category": "API & Integration",
+            "icon": "fa-plug",
+            "description": "외부 서비스 및 데이터 연동",
             "items": [
                 "REST API",
                 "K-EXAONE 2.5 API",
                 "VWorld API",
-                "Dashboard API"
+                "Dashboard API",
+                "GitHub API",
+                "Formspree"
             ]
         },
         {
             "id": "gis",
             "category": "GIS & Spatial Data",
+            "icon": "fa-map-location-dot",
+            "description": "공간정보 처리 및 지리정보 분석",
             "items": [
                 "GIS",
                 "PNU",
@@ -286,6 +310,10 @@
             ]
         }
     ],
+
+
+
+
     "featuredProjects": [
         {
             "id": "safety-dashboard",

@@ -459,13 +459,34 @@ const renderTraining = (training) => {
 // 12. Skills
 // ========================================
 
+
 const renderSkills = (skills) => {
 
-    const html = skills.map(({ category, items }) => `
+    const html = skills.map(({
+        category,
+        icon = "fa-code",
+        description = "",
+        items
+    }) => `
 
         <article class="skill-card">
 
-            <h3>${escapeHTML(category)}</h3>
+            <div class="skill-card-heading">
+
+                <span class="skill-category-icon"
+                      aria-hidden="true">
+
+                    <i class="fa-solid ${escapeHTML(icon)}"></i>
+
+                </span>
+
+                <h3>${escapeHTML(category)}</h3>
+
+            </div>
+
+            <p class="skill-description">
+                ${escapeHTML(description)}
+            </p>
 
             <ul class="skill-items">
 
@@ -482,6 +503,7 @@ const renderSkills = (skills) => {
     `).join("");
 
     setHTML("#skills-list", html);
+
 };
 
 

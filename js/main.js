@@ -24,6 +24,14 @@ import {
     initializeContact
 } from "./contact.js";
 
+import {
+    initializeAnimations
+} from "./animation.js";
+
+import {
+    initializeProjectMedia
+} from "./media.js";
+
 // 웹사이트 초기화
 const initializeApp = async () => {
 
@@ -46,6 +54,12 @@ const initializeApp = async () => {
 
         // 문의 폼 초기화
         initializeContact(profile.contact);
+
+        // 타이핑 및 스크롤 등장 애니메이션 초기화
+        initializeAnimations(profile.hero.typingTexts);
+
+        // 프로젝트 영상 자동 재생 초기화
+        initializeProjectMedia();
 
         // 3. 실행 결과 확인
         console.log("ingu Portfolio initialized.");
