@@ -2542,7 +2542,11 @@ main {
    ======================================== */
 
 .theme-toggle {
-    gap: var(--space-2);
+    width: 40px;
+    height: 40px;
+
+    padding: 0;
+    flex-shrink: 0;
 }
 
 .theme-icon {
@@ -2551,7 +2555,7 @@ main {
 }
 
 .theme-label {
-    white-space: nowrap;
+    display: none;
 }
 
 
@@ -2565,21 +2569,6 @@ main {
     border-color: var(--color-primary);
 }
 
-
-/* Compact Mobile Header */
-
-@media (max-width: 480px) {
-
-    .theme-toggle {
-        width: 40px;
-        padding: 0;
-    }
-
-    .theme-label {
-        display: none;
-    }
-
-}
 
 
 /* ========================================
