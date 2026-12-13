@@ -406,7 +406,9 @@
         "username": "neoinkyu",
         "apiBaseUrl": "https://api.github.com",
         "profileUrl": "https://github.com/neoinkyu",
-        "excludedRepositories": []
+        "excludedRepositories": [
+            "neoinkyu.github.io"
+        ]
     },
     "contact": {
         "title": "Let's Work Together.",
