@@ -385,7 +385,7 @@
         "title": "Let's Work Together.",
         "description": "새로운 아이디어, 기술적인 도전, 협업에 관한 이야기를 환영합니다.",
         "provider": "formspree",
-        "endpoint": "",
+        "endpoint": "https://formspree.io/f/xljnbevk",
         "privacyNotice": "문의 시 입력한 이름, 이메일 및 메시지는 문의 확인과 답변을 위해 이용되며, Formspree를 통해 전송됩니다.",
         "subjects": [
             {

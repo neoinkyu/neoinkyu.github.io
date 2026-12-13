@@ -2678,3 +2678,56 @@ main {
     }
 
 }
+
+
+/* ========================================
+   33. Contact Form Interactions
+   ======================================== */
+
+
+/* Disabled Submit Button */
+
+#contact-submit:disabled {
+    opacity: 0.65;
+
+    cursor: not-allowed;
+
+    transform: none;
+
+    box-shadow: none;
+}
+
+#contact-submit:disabled:hover {
+    background-color: var(--color-primary);
+}
+
+
+/* Loading Status */
+
+.form-status.loading {
+    animation: contact-pulse 1.5s ease-in-out infinite;
+}
+
+@keyframes contact-pulse {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.6;
+    }
+
+}
+
+
+/* Reduced Motion */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .form-status.loading {
+        animation: none;
+    }
+
+}

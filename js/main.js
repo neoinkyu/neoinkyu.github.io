@@ -20,6 +20,10 @@ import {
     initializeGitHub
 } from "./github.js";
 
+import {
+    initializeContact
+} from "./contact.js";
+
 // 웹사이트 초기화
 const initializeApp = async () => {
 
@@ -39,6 +43,9 @@ const initializeApp = async () => {
 
         // GitHub API 연동 초기화
         initializeGitHub(profile.github);
+
+        // 문의 폼 초기화
+        initializeContact(profile.contact);
 
         // 3. 실행 결과 확인
         console.log("ingu Portfolio initialized.");
