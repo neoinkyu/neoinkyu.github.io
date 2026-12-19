@@ -246,8 +246,7 @@
                 "Ubuntu",
                 "Caddy",
                 "systemd",
-                "Docker",
-                "Docker Compose"
+                "Docker"
             ]
         },
         {
